@@ -1,3 +1,5 @@
+console.log("Registration number:BD/2025/TC3/170")
+
 import path from 'path';
 console.log(`the basename of the current file is: ${path.basename (import.meta.url)}`)
 
